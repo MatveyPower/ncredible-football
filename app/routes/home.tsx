@@ -1,13 +1,9 @@
-import type { Route } from "./+types/home";
-import { Welcome } from "~/welcome/welcome";
+import { redirect } from "react-router";
 
-export function meta({}: Route.MetaArgs) {
-  return [
-    { title: "New React Router App" },
-    { name: "description", content: "Welcome to React Router!" },
-  ];
+export function loader() {
+  return redirect("/fantasy.html");
 }
 
 export default function Home() {
-  return <Welcome />;
+  return <a href="/fantasy.html">Incredible Football</a>;
 }
